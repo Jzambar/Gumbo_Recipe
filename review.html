@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<!-- 
+	Student Name: Jacob Zambardino
+	File Name:    template.html
+	Date:         11/20/2024
+-->
+
+<html lang="en">
+
+<head>
+
+	<title>Cajun Cooking: Template</title>
+	
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, inital-scale=1.0">
+
+	<link rel="icon" type="image/png" href="images/favicon_1.png">
+	<link rel="stylesheet" href="css/styles.css">
+
+<!-- 
+Custom Google Fonts
+Libre Baskerville
+Poppins
+-->
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	
+	
+	
+</head>
+
+<body>
+
+<!--Tablet-Desktop Nav-->	
+<nav class="tablet-desktop">
+	<ul>
+		<li><a href="index.html">Home</a></li>
+		<li><a href="recipe.html">Recipe</a></li> 
+		<li><a href="tips.html">Tips</a></li> 
+		<li><a href="nutrition.html">Nutrition</a></li>
+		<li><a href="review.html">Review</a></li>
+	</ul>
+</nav>
+
+<header>
+	<div class="mobile-title">
+		<h1>Comment & Review</h1>
+		<h4>(Chicken and Sausage Gumbo)</h4>
+	</div>
+</header>
+
+<div class="hero-image tablet-desktop" style="height: 20%;">
+	<div class="title-desktop">
+		<h1>Comment and Review</h1>
+	</div>
+</div>
+
+<!--Mobile Nav Menu-->
+	<nav class="mobile-nav">
+		<div id="menu-links">
+			<a href="index.html">Home</a>
+			<a href="recipe.html">Recipe</a>
+			<a href="tips.html">Tips</a>
+			<a href="nutrition.html">Nutrition Info</a>
+			<a href="review.html">Review</a>
+		</div>
+
+	</nav>
+
+	<a class="menu-icon" onclick="hamburger()">
+		<div>&#9776;</div>
+	</a>
+	
+	<main>
+<div class="container">
+
+			
+
+			<form>
+
+				<fieldset>
+					<legend>Name</legend>
+					<label for="fName">First:</label>
+					<input type="text" name="fName" id="fName" maxlength="20" required>
+
+					<label for="lName">Last:</label>
+					<input type="text" name="lName" id="lName">
+				</fieldset>
+
+				<fieldset>
+					<legend>Rating</legend>
+					<h3>Select your Methods</h3>
+
+					<label for="gumbo-version">Gumbo Version:</label>
+					<select id="gumbo-version" name="gumbo">
+						<option value="Chicken & Sausage">Chicken & Sausage</option>
+						<option value="Turkey & Sausage">Turkey & Sausage</option>
+						<option value="Seafood">Seafood</option>
+						<option value="Other">Other</option>
+					</select>
+
+					<h3>Roux</h3>
+
+					
+					<label for="homemade">Homemade</label>
+					<input type="radio" id="homemade" name="roux" value="Homemade">
+					<label for="store">Store-Bought</label>
+					<input type="radio" id="store" name="roux" value="Store-Bought">
+
+				<div class="center">
+
+					<h3>How thick was the Gumbo?</h3>
+
+					<label for="thin-1"> (Thin) 1.</label>
+					<input type="radio" id="thin-1" name="thickness" value="(Thin) 1.">
+					<label for="thin-2">2.</label>
+					<input type="radio" id="thin-2" name="thickness" value="2.">
+					<label for="thin-3">3.</label>
+					<input type="radio" id="thin-3" name="thickness" value="3.">
+					<label for="thin-4">4.</label>
+					<input type="radio" id="thin-4" name="thickness" value="4.">
+					<label for="thick-5">5.</label>
+					<input type="radio" id="thick-5" name="thickness" value="5.">
+					<label for="thick-6">6.</label>
+					<input type="radio" id="thick-6" name="thickness" value="6.">
+					<label for="thick-7">7.</label>
+					<input type="radio" id="thick-7" name="thickness" value="7.">
+					<label for="thick-8">8.</label>			
+					<input type="radio" id="thick-8" name="thickness" value="8.">
+					<label for="thick-9">9.</label>
+					<input type="radio" id="thick-9" name="thickness" value="9.">
+					<label for="thick-10">10.</label>
+					<input type="radio" id="thick-10" name="thickness" value="10-Thick Stew.">
+					<p style="display: inline;">(Thick)</p>
+					
+					<h3>Instructions</h3>
+
+					<label for="bad-1">(Bad) &nbsp; 1.</label>
+					<input type="radio" id="bad-1" name="instructions" value="1.">
+					<label for="bad-2">2.</label>
+					<input type="radio" id="bad-2" name="instructions" value="2.">
+					<label for="bad-3">3.</label>
+					<input type="radio" id="bad-3" name="instructions" value="3.">
+					<label for="bad-4">4.</label>
+					<input type="radio" id="bad-4" name="instructions" value="4.">
+					<label for="good-5">5.</label>
+					<input type="radio" id="good-5" name="instructions" value="5.">
+					<label for="good-6">6.</label>
+					<input type="radio" id="good-6" name="instructions" value="6.">
+					<label for="good-7">7.</label>
+					<input type="radio" id="good-7" name="instructions" value="7.">
+					<label for="good-8">8.</label>
+					<input type="radio" id="good-8" name="instructions" value="8.">
+					<label for="good-9">9.</label>
+					<input type="radio" id="good-9" name="instructions" value="9.">
+					<label for="good-10">10.</label>
+					<input type="radio" id="good-10" name="instructions" value="10.">
+					<p style="display: inline;">(Good)</p>
+					
+
+					<h3>Overall Rating</h3>
+
+					<label for="worst-1">(Worst) &nbsp; 1.</label>
+					<input type="radio" id="worst-1" name="rating" value="1.">
+					<label for="worst-2">2.</label>
+					<input type="radio" id="worst-2" name="rating" value="2.">
+					<label for="worst-3">3.</label>
+					<input type="radio" id="worst-3" name="rating" value="3.">
+					<label for="worst-4">4.</label>
+					<input type="radio" id="worst-4" name="rating" value="4.">
+					<label for="best-5">5.</label>
+					<input type="radio" id="best-5" name="rating" value="5.">
+					<label for="best-6">6.</label>
+					<input type="radio" id="best-6" name="rating" value="6.">
+					<label for="best-7">7.</label>
+					<input type="radio" id="best-7" name="rating" value="7.">
+					<label for="best-8">8.</label>
+					<input type="radio" id="best-8" name="rating" value="8.">
+					<label for="best-9">9.</label>
+					<input type="radio" id="best-9" name="rating" value="9.">
+					<label for="best-10">10.</label>
+					<input type="radio" id="best-10" name="rating" value="10.">
+					<p style="display: inline;">(Best)</p>
+
+				
+					<h3>Where did you find Cajun Cooking?</h3>
+
+					<label for="google">Google Search</label>
+					<input type="checkbox" id="google" name="find" value="Google Search">
+					<label for="friends">Friends</label>
+					<input type="checkbox" id="friends" name="find" value="Friends">
+					<label for="family">Family</label>
+					<input type="checkbox" id="family" name="find" value="Family">
+					<label for="social">Social Media</label>
+					<input type="checkbox" id="social" name="find" value="Social Media">
+					<label for="other">Other</label>
+					<input type="checkbox" id="other" name="find" value="Other">
+
+					
+
+				</div>
+
+				<h3 class="action">Additional Comments:</h3>
+					<textarea name="message" rows="5" cols="60">
+						comment...
+					</textarea>
+
+					<div id="submit-buttons">
+						<input type="submit" id="submit" value="Post" class="btn"><br>
+				<input type="reset" id="reset" value="Reset" class="btn">
+			</div>
+
+				</fieldset>
+				
+			</form>
+			
+		
+
+
+	</div>
+	</main>
+	
+
+	<footer>
+		<p>&copy; Copyright 2024. ALL Rights Reserved.</p>
+		<p><a href="mailto:dzambardino@atu.edu">dzambardino@atu.edu</a></p>
+	</footer>
+
+<!--Javascript linking-->
+<script src="scripts/script.js"></script>
+
+</body>
+</html>

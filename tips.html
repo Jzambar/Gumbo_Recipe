@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!-- 
+	Student Name: Jacob Zambardino
+	File Name:    template.html
+	Date:         11/20/2024
+-->
+
+<html lang="en">
+
+<head>
+
+	<title>Cajun Cooking: Tips</title>
+	
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, inital-scale=1.0">
+
+	<link rel="icon" type="image/png" href="images/favicon_1.png">
+	<link rel="stylesheet" href="css/styles.css">
+
+<!-- 
+Custom Google Fonts
+Libre Baskerville
+Poppins
+-->
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	
+	
+	
+</head>
+
+<body>
+
+<!--Tablet-Desktop Nav-->	
+<nav class="tablet-desktop">
+	<ul>
+		<li><a href="index.html">Home</a></li>
+		<li><a href="recipe.html">Recipe</a></li> 
+		<li><a href="tips.html">Tips</a></li> 
+		<li><a href="nutrition.html">Nutrition</a></li>
+		<li><a href="review.html">Review</a></li>
+	</ul>
+</nav>
+
+<header>
+	<div class="mobile-title">
+		<h1>Tips & Variations</h1>
+		<h4>(Chicken and Sausage Gumbo)</h4>
+	</div>
+</header>
+
+<div class="hero-image tablet-desktop" style="height: 20%;">
+	<div class="title-desktop">
+		<h1>Tips and Variations</h1>
+	</div>
+</div>
+
+
+<!--Mobile Nav Menu-->
+	<nav class="mobile-nav">
+		<div id="menu-links">
+			<a href="index.html">Home</a>
+			<a href="recipe.html">Recipe</a>
+			<a href="tips.html">Tips</a>
+			<a href="nutrition.html">Nutrition Info</a>
+			<a href="review.html">Review</a>
+		</div>
+
+	</nav>
+
+	<a class="menu-icon" onclick="hamburger()">
+		<div>&#9776;</div>
+	</a>
+	
+<!--Mobile/Tablet main content-->
+	<main>
+		<div class="container">
+			
+
+		<div id="common-tips">
+			<article>
+				<header>
+					<h2 class="pizzazz">Common tips to practice</h2>
+				</header>
+				<ul>
+					<li>While you prepare your vegetables for this meal and even future meals I highly reccommend saving the leftover bits you would normally discard. You can save them in a bag/container in the freezer for future use in any stock recipe.
+						<br>
+						<p class="asterisk">See figure [1]</p>
+					</li>
+						
+					<li>When choosing sausage for Gumbo it can be confusing with many differences in brand. The best sausage is going to have a strong smoke flavor and thicker texture/skin to hold up in the cooking process. I choose "Country Pleasin - Green Onion" from my region.
+						<br>
+						<p class="asterisk">See figure [2]</p>
+					</li>
+					
+					<li>If you don't want to use chicken powder/ salt and pepper. You can easily use any spice/seasoning mix you have and enjoy, most of the flavor will come from the meats, roux, and trinity.</li>
+					<li>When cooking with chicken it's best to use whole, bone-in, as opposed to boneless</li>
+					<li>If your local grocery store sells premade roux don't worry about making it homemade. Store-bought from a jar tastes no different, and it cuts labor down tremendously.</li>
+					<li>If you decide to make a homemade roux, there is a more in depth video <a class="link" href="https://www.youtube.com/watch?v=4YkS84mjM7Y&t=37s" target="_blank"><span>here</span></a> that is very helpful</li> 
+			
+				</ul>
+			
+			</article>
+			
+		</div>
+			<div class="mobile-tablet">
+				<div id="side-imgs">
+					<figure>
+						<img class="boxshadow" src="images/scraps.png" alt="vegetable scraps in a pot of stock water cooking.">
+							<figcaption><p>[1] - stock with scraps</p></figcaption>
+					</figure>
+					<figure>
+						<img class="boxshadow" src="images/brand_name.png" alt="Country Pleasin brand name sausages.">
+							<figcaption><p>[2] - Country Pleasin' brand</p></figcaption>
+					</figure>
+				</div>
+
+			<div id="side-article">
+				<article>
+					<header>
+						<h2>Variations</h2>
+					</header>
+						<p>1. Seafood Gumbo</p>
+						<p>Replace chicken and sausage with favorite seafood, and compliment with Old Bay seasoning and seafood stock</p>
+						<p>2. Everything Gumbo</p>
+						<p>Mix in whatever you have/want, chicken-sausage-shrimp is my personal favorite</p>
+						<p>3. Black Coffee</p>
+						<p>Brew a pot of coffee while you cook, adding black coffee to your chicken stock adds a unique flavor and you can even add some later if you need to thin out your gumbo.</p>
+						<p>4. Habenero Pepper</p>
+						<p>For a spicy kick, cut slits into 1-3 whole habenero peppers and add in with sausage/proteins</p>
+						<p>5. Boiled Egg</p>
+						<p>An old family tradition simply drop in soft-medium boiled eggs at the end for a gumbo-flavored egg side</p>
+						<p>6. Okra</p>
+						<p>This is a huge deal breaker for me but many enthusiasts love sliced okra in their gumbo, I prefer mine pickled on the side</p>
+						<p>7. Get Creative</p>
+						<p>Lastly, have fun making gumbo, what truly makes a great gumbo is all the thought and effort you put into it. Love is the best ingredient here.</p>
+				</article>
+			</div>
+
+		</div>
+
+<!--Desktop only main content-->
+
+	<div id="scrap">
+		<div class="img-txt">
+			<img class="boxshadow" src="images/scraps.png" alt="A stock pot filled with scraps">
+				<p>[1] - stock with scraps</p>
+		</div>
+			
+		<div id="midsection">
+		
+			<article>
+				<section>
+					<header>
+						<h2 class="action">Variations</h2>
+					</header>
+						<p style="text-align: center;">Alternatives, and add-ins</p>
+				</section>
+				<p>1. Seafood Gumbo</p>
+				<p>Replace chicken and sausage with favorite seafood, and compliment with Old Bay seasoning and seafood stock</p>
+				<p>2. Everything Gumbo</p>
+				<p>Mix in whatever you have/want, chicken-sausage-shrimp is my personal favorite</p>
+				<p>3. Black Coffee</p>
+				<p>Brew a pot of coffee while you cook, adding black coffee to your chicken stock adds a unique flavor and you can even add some later if you need to thin out your gumbo.</p>
+				<p>4. Habenero Pepper</p>
+				<p>For a spicy kick, cut slits into 1-3 whole habenero peppers and add in with sausage/proteins</p>
+				<p>5. Boiled Egg</p>
+				<p>An old family tradition simply drop in soft-medium boiled eggs at the end for a gumbo-flavored egg side</p>
+				<p>6. Okra</p>
+				<p>This is a huge deal breaker for me but many enthusiasts love sliced okra in their gumbo, I prefer mine pickled on the side</p>
+				<p>7. Get Creative</p>
+				<p>Lastly, have fun making gumbo, what truly makes a great gumbo is all the thought and effort you put into it. Love is the best ingredient here.</p>
+			</article>
+		</div>
+		<div class="img-txt">
+			<img class="boxshadow" src="images/brand_name.png" alt="corporate photo of country pleasin brand sausage with green onion.">
+				<p>[2] - Country Pleasin' brand</p>
+		</div>
+
+	</div>
+</div>
+	
+	</main>
+	
+
+	<footer>
+		<p>&copy; Copyright 2024. ALL Rights Reserved.</p>
+		<p><a href="mailto:dzambardino@atu.edu">dzambardino@atu.edu</a></p>
+	</footer>
+
+<!--Javascript linking-->
+<script src="scripts/script.js"></script>
+
+</body>
+</html>
